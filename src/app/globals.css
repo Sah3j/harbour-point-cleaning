@@ -1,26 +1,27 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* Palette sampled from the Harbour Point logo */
+@theme {
+  --color-navy-950: #071a33;
+  --color-navy-900: #0d2a4f;
+  --color-navy-800: #133a68;
+  --color-brand-50: #eef6fd;
+  --color-brand-100: #d9ebfb;
+  --color-brand-300: #8cc3f2;
+  --color-brand-500: #2a8be0;
+  --color-brand-600: #1565c0;
+  --color-brand-700: #0f4f9b;
+
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-montserrat);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: #0f172a;
 }
