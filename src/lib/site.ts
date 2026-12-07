@@ -14,7 +14,12 @@ export const site = {
   ],
   email: "harbourpointcleaningservices@outlook.com",
   hours: "Mon–Sat, 7am–7pm · Off-hours cleaning available",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://harbourpointcleaning.com",
+  // Custom domain if set; otherwise the Vercel production URL (e.g. harbour-point-cleaning.vercel.app).
+  url:
+    process.env.NEXT_PUBLIC_SITE_URL ??
+    (process.env.VERCEL_PROJECT_PRODUCTION_URL
+      ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+      : "http://localhost:3000"),
 };
 
 // Shorthand for the main number.
